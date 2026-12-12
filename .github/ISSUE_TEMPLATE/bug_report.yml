@@ -1,0 +1,40 @@
+name: Bug report
+description: Side buttons not working, or something else broken
+labels: [bug]
+body:
+  - type: checkboxes
+    attributes:
+      label: Before you file
+      options:
+        - label: I reset the permissions with the two `tccutil` commands in the README, reopened the app and granted both again
+          required: true
+  - type: input
+    attributes:
+      label: Mouse model
+      placeholder: Xiaomi Mi Dual Mode Wireless Mouse Silent Edition
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: macOS version and Mac
+      placeholder: macOS 15.2, MacBook Pro M4 Pro
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: App version
+      description: Finder → Applications → XiaomiMouseFix → Get Info
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happens
+      description: What the menu bar icon shows (mouse connected? both permissions granted?) and what the buttons do.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: make sniff output (optional)
+      description: If you built from source, run `make sniff`, press Back then Forward, and paste the lines.
+      render: text
